@@ -1,0 +1,5 @@
+[
+  { "id": "c1", "name": "Design Squad", "lastMessage": "Pushing updated mockups", "time": "09:12" },
+  { "id": "c2", "name": "Sprint Sync", "lastMessage": "Next steps?", "time": "Yesterday" },
+  { "id": "c3", "name": "Ops & Alerts", "lastMessage": "CPU spike resolved", "time": "Mon" }
+]

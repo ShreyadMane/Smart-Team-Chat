@@ -1,0 +1,12 @@
+{
+  "c1": [
+    { "id": "m1", "author": "You", "text": "Can we try a lighter header?", "time": "09:03" },
+    { "id": "m2", "author": "Mira", "text": "Sure—uploading in 10.", "time": "09:05" }
+  ],
+  "c2": [
+    { "id": "m1", "author": "Raj", "text": "Retro notes posted.", "time": "16:20" }
+  ],
+  "c3": [
+    { "id": "m1", "author": "Bot", "text": "Alert resolved automatically.", "time": "07:51" }
+  ]
+}
